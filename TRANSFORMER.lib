@@ -1,0 +1,8 @@
+* model for a simple transformer
+.subckt Couple2Ls n1 n2 n3 n4
+R1 n1 nint1 1m
+Ls1 nint1 n2 10m
+R2 n3 nint3 1m
+Ls2 nint3 n4 5m
+Ks1 Ls1 Ls2 0.99
+.ends
